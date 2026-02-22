@@ -12,6 +12,7 @@ Uploading documents requires a protected system, where users can upload files qu
 * Establish a white-label upload platform that can be a part of CloudFormation, and a re-usable component.
 
 # Proposed architecture
+<img width="1400" height="997" alt="Safe File Upload System - Page 1" src="https://github.com/user-attachments/assets/14227233-e121-4c6b-abb3-897f0cfefc7f" />
 
 
 
