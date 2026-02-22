@@ -14,6 +14,9 @@ Uploading documents requires a protected system, where users can upload files qu
 # Proposed architecture
 <img  alt="Safe File Upload System - Page 1" src="https://github.com/user-attachments/assets/14227233-e121-4c6b-abb3-897f0cfefc7f" />
 
+<img  alt="Safe File Upload System - Page 2 (1)" src="https://github.com/user-attachments/assets/7ff424eb-4863-4173-bb2a-5dd9e8ecbb85" />
+
+
 
 
 
